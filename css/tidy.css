@@ -1,0 +1,65 @@
+/*
+ * tidy.css — perapihan kecil untuk index.html, store.html, contact.html.
+ * Dimuat paling akhir; CSS asli tidak diubah.
+ * Hapus file ini + baris <link> di ketiga halaman untuk kembali ke tampilan awal.
+ */
+
+html, body { overflow-x: hidden; }
+
+/* ---------- Home: hero ---------- */
+.hero .black-box {
+  height: auto;
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+}
+.hero .real-hero {
+  margin-top: 0;
+  padding: 2.5rem 0;
+  flex: 1;
+  align-items: center;
+}
+.hero .text .heading { line-height: 1.1; margin-bottom: .5rem; }
+.hero .text .deskripsi { line-height: 1.6; max-width: 30rem; }
+.hero .text span { font-size: .9rem; padding: .6rem 1.25rem; display: inline-block; }
+
+/* ---------- Home: about ---------- */
+.about .body { line-height: 1.7; margin-right: 2rem; }
+
+/* ---------- Home: store ---------- */
+.store .text .line-3 { line-height: 1.7; }
+.store .image img { max-width: 420px; }
+
+/* ---------- Home: contact ---------- */
+.contact a .image { margin: .5rem 0; }
+
+/* ---------- Store: produk ---------- */
+.product { padding-top: 2rem; }
+.product .deskripsi { min-width: 18rem; }
+
+/* ---------- Contact page ---------- */
+.contact { min-height: 100vh; height: auto; }
+
+/* ---------- Mobile: teks tidak boleh lebih kecil dari ~14px ---------- */
+@media screen and (max-width: 576px) {
+  .hero .black-box { min-height: 0; border-radius: 1.5rem; }
+  .hero .real-hero { padding: 2rem 0 1rem; }
+  .hero .text { margin-left: .5rem; }
+
+  .about .head .judul { width: auto; padding-right: 2.5rem; }
+  .about .body { margin: 1.5rem 1rem 1rem; }
+
+  .store .black { padding: 1.5rem 1rem; }
+  .store .text .line-1 { font-size: 1.15rem; }
+  .store .text .line-2 { font-size: 2.2rem; }
+  .store .text .line-3 { font-size: .9rem; text-align: left; }
+  .store .buy { padding-top: 1.25rem; }
+  .store .buy a span { padding: .6rem 1.25rem; font-size: .9rem; }
+  .store .image img { width: 80%; }
+
+  .product .judul { font-size: 1.6rem; }
+  .product .deskripsi { font-size: .9rem; line-height: 2.2rem; width: 100%; min-width: 0; padding: .75rem 1.25rem; }
+  .product a span { font-size: .9rem; }
+
+  .contact .judul { font-size: 1.5rem; }
+}
